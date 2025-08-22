@@ -1,8 +1,7 @@
 # About Me 👋
-Hi, I'm Nihar
-
+Hi, I'm Dhanvi
 🎓 BCA Student at SVGU University
-💻 Interested in App Development and ML
+💻 Interested in Data Science and AL
 # My Goals 🌟
-Learn Java, Python, and Machine Learning
+Learn Java, Python, and 
 Build useful projects
